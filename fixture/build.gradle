@@ -1,0 +1,10 @@
+plugins { id 'com.android.application' }
+android {
+    namespace 'io.github.breezewind.isle.fixture'
+    compileSdk 35
+    defaultConfig {
+        applicationId 'io.github.breezewind.isle.fixture'
+        minSdk 28
+        targetSdk 35
+    }
+}
