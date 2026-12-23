@@ -10,3 +10,7 @@
 ## 2026-12-23 · archive-20261223
 
 Codex 按要求停止功能开发，基于 976c3bd 只归档剩余的插画 PNG、WebP、提示词并更新下载说明。原始 PNG 校验一致。Mori 保持 d8f75ce，未调整代码、端点和账号。这里没有已完成的平台插件。归档工具固定使用首批文件名，复核最终版请以 Release 的 SHA256SUMS.txt、包内 sources.json 及校验表为准。
+
+## 2026-12-24 · 公开接手
+
+项目所有者已明确授权公开 breeze-wind/WhaleIsle。Codex 在 994a535 基础上更新 README.md 与 docs/handoff.md 的访问说明。GitHub 管理接口已返回 public，两个历史 Release 的五个附件与本地 SHA-256 一致。未改代码、归档字节、标签或协作者权限。后续智能体从 main 开始，按 AGENTS.md 交接。旧包内的私有状态提示为历史记录。

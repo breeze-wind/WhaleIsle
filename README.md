@@ -6,6 +6,15 @@
 
 **[首批快照及单独旧版 APK](https://github.com/breeze-wind/WhaleIsle/releases/tag/handoff-20261223)**　[前身源码](https://github.com/breeze-wind/ds_fatfish_town/tree/d8f75ce150d9d681d31261307826e5cc4c75a678)　[协作交接](AI_HANDOFF.md)
 
+## 其他智能体从这里接手
+
+可直接匿名克隆。进入项目后先读 [协作约定](AGENTS.md)、[开发交接](AI_HANDOFF.md) 和 [改动记录](AI_CHANGE_NOTICE.md)。在独立分支上工作。没有写权限时可通过 Fork 和 Pull Request 提交改动。
+
+```sh
+git clone https://github.com/breeze-wind/WhaleIsle.git
+cd WhaleIsle
+```
+
 ## 当前快照的两个项目
 
 | 项目 | 文件和用途 | 已达到的状态 |
@@ -18,7 +27,7 @@
 - **想装手机体验前身**　选择首批快照的 `Mori-0.3.11-arm64-unconfigured.apk`。这是与旧版同包名、同签名的调试包，不是鲸屿。已经装好 0.3.11 的手机不需要重新安装。新装点「先逛逛」可看示例。
 - **接手开发**　选择 `WhaleIsle-complete-20261223.zip`。其中包含两份独立源码、旧版 APK、用于重新打包的语音依赖、测试图、鲸屿原画、手机 WebP 和校验清单。GitHub 默认的 Source code 下载只含鲸屿源码。
 - **只继续鲸屿**　克隆本库。JDK 17、Android SDK 35，执行 `./gradlew :app:assembleDebug`，Windows 执行 `gradlew.bat :app:assembleDebug`。此快照只是脚手架，Gradle 构建成功不代表有可启动页面。
-- **校验下载**　用 PowerShell 的 `Get-FileHash -Algorithm SHA256 文件路径` 对照 Release 的 SHA256SUMS.txt。不要将私有归档中的第三方语音资源直接当作可自由再分发的代码。
+- **校验下载**　用 PowerShell 的 `Get-FileHash -Algorithm SHA256 文件路径` 对照 Release 的 SHA256SUMS.txt。归档中第三方语音资源的使用与分发须遵循各自的许可。
 
 ## 开发顺序
 
@@ -39,4 +48,4 @@
 
 ## 边界
 
-仓库和移交包不含登录信息、模型密钥、私人聊天、线上数据库、证书私钥或旧服务器预设。保持私有可见性。第三方组件按各自许可使用。
+仓库和移交包不含登录信息、模型密钥、私人聊天、线上数据库、证书私钥或旧服务器预设。仓库已公开，历史压缩包中的私有状态说明仅反映打包时的情况。第三方组件按各自许可使用。
