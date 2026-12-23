@@ -2,7 +2,9 @@
 
 独立的 Android 角色项目。目标是让你在 B 站或抖音刷到一段内容时，随时能叫她过来一起看、讨论，或请她拟一条像她自己会说的话。她会有自己的喜好、立场和记忆边界。
 
-**[下载首批移交包](https://github.com/breeze-wind/WhaleIsle/releases/tag/handoff-20261223)**　[前身源码](https://github.com/breeze-wind/ds_fatfish_town/tree/d8f75ce150d9d681d31261307826e5cc4c75a678)　[协作交接](AI_HANDOFF.md)
+**[直接下载最终打包版 ZIP](https://github.com/breeze-wind/WhaleIsle/releases/download/archive-20261223/WhaleIsle-complete-20261223.zip)**　[发布说明与校验](https://github.com/breeze-wind/WhaleIsle/releases/tag/archive-20261223)　[鲸屿原画及提示词](docs/art/README.md)
+
+**[首批快照及单独旧版 APK](https://github.com/breeze-wind/WhaleIsle/releases/tag/handoff-20261223)**　[前身源码](https://github.com/breeze-wind/ds_fatfish_town/tree/d8f75ce150d9d681d31261307826e5cc4c75a678)　[协作交接](AI_HANDOFF.md)
 
 ## 当前快照的两个项目
 
@@ -13,8 +15,8 @@
 
 ### 从哪个文件开始
 
-- **想装手机体验前身**　选择 Release 的 `Mori-0.3.11-arm64-unconfigured.apk`。这是与旧版同包名、同签名的调试包，不是鲸屿。已经装好 0.3.11 的手机不需要重新安装。新装点「先逛逛」可看示例。
-- **接手开发**　选择 `WhaleIsle-handoff-20261223.zip`。其中包含两份独立源码、旧版 APK、用于重新打包的语音依赖、测试图和校验清单。GitHub 默认的 Source code 下载只含鲸屿源码。
+- **想装手机体验前身**　选择首批快照的 `Mori-0.3.11-arm64-unconfigured.apk`。这是与旧版同包名、同签名的调试包，不是鲸屿。已经装好 0.3.11 的手机不需要重新安装。新装点「先逛逛」可看示例。
+- **接手开发**　选择 `WhaleIsle-complete-20261223.zip`。其中包含两份独立源码、旧版 APK、用于重新打包的语音依赖、测试图、鲸屿原画、手机 WebP 和校验清单。GitHub 默认的 Source code 下载只含鲸屿源码。
 - **只继续鲸屿**　克隆本库。JDK 17、Android SDK 35，执行 `./gradlew :app:assembleDebug`，Windows 执行 `gradlew.bat :app:assembleDebug`。此快照只是脚手架，Gradle 构建成功不代表有可启动页面。
 - **校验下载**　用 PowerShell 的 `Get-FileHash -Algorithm SHA256 文件路径` 对照 Release 的 SHA256SUMS.txt。不要将私有归档中的第三方语音资源直接当作可自由再分发的代码。
 
