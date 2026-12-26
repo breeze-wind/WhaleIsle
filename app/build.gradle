@@ -11,13 +11,23 @@ android {
         minSdk 28
         targetSdk 35
         versionCode 1
-        versionName '0.1.0'
+        versionName '0.1.0-room'
         testInstrumentationRunner 'androidx.test.runner.AndroidJUnitRunner'
     }
     buildFeatures { compose true; buildConfig true }
     buildTypes {
-        debug { applicationIdSuffix '.debug' }
+        debug { applicationIdSuffix '.companion' }
         release { minifyEnabled false }
+        // A small standalone APK for local trials. Does not use any production signing key.
+        preview {
+            initWith release
+            applicationIdSuffix '.companion'
+            signingConfig signingConfigs.debug
+            matchingFallbacks = ['release']
+            minifyEnabled true
+            shrinkResources true
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'preview.pro'
+        }
     }
     compileOptions {
         sourceCompatibility JavaVersion.VERSION_17
@@ -40,7 +50,7 @@ dependencies {
     implementation "androidx.core:core-ktx:1.15.0"
     implementation "com.squareup.okhttp3:okhttp:4.12.0"
     implementation "org.jetbrains.kotlinx:kotlinx-coroutines-android:1.9.0"
-    implementation "com.google.mlkit:text-recognition-chinese:16.0.1"
+    // No screen capture or OCR dependency for the companion preview.
     testImplementation 'junit:junit:4.13.2'
     testImplementation 'org.json:json:20250107'
     testImplementation 'com.squareup.okhttp3:mockwebserver:4.12.0'

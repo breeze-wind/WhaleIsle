@@ -2,7 +2,7 @@
 
 [原始 PNG](harbor.png) · [手机 WebP](../../app/src/main/res/drawable-nodpi/harbor.webp)
 
-内置 imagegen 生成，未使用外部 CLI。PNG 保留原始输出，WebP 为同图的手机资源副本。两份文件均为静态美术素材。此快照尚未将素材接入可运行的鲸屿界面。
+内置 imagegen 生成，未使用外部 CLI。PNG 保留原始输出，WebP 为同图的手机资源副本。两份文件均为静态美术素材。原画归档来自 2026-12-23，本分支已将 WebP 用作画室首屏。其他姿态见[场景原画和提示词](room.md)。
 
 ## 生成时使用的完整提示词
 
